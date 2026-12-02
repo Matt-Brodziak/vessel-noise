@@ -1,0 +1,29 @@
+[project]
+name = "vessel"
+version = "0.1.0"
+description = "Zindi Vessel Noise Challenge"
+requires-python = ">=3.11"
+dependencies = [
+    "polars>=1.0",
+    "pyarrow",
+    "numpy",
+    "pandas",
+    "scipy",
+    "scikit-learn",
+    "lightgbm",
+    "matplotlib",
+    "ipykernel",
+    "tqdm",
+]
+
+[project.optional-dependencies]
+audio = ["soundfile"]
+maps = ["geopandas", "contextily"]
+dl = ["torch"]
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,36 @@
+# ---- Competition data: for this challenge only, never commit ----
+data/
+*.zip
+*.parquet
+*.wav
+*.flac
+
+# ---- Generated outputs: large, and the code makes them again ----
+models/
+*.pkl
+*.joblib
+*.pt
+*.lgb
+mlruns/
+submissions/*.csv
+!submissions/log.csv
+
+# ---- Python environment and caches ----
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# ---- Secrets and personal files ----
+.env
+CLAUDE.local.md
+
+# ---- OS and editor ----
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
